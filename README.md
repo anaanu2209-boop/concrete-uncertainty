@@ -2,6 +2,8 @@
 
 If the inference engines agree, are their strength intervals reliable on previously unseen concrete mixes?
 
+**New here?** Open this clone in Codex and type **`setup`**. You’ll get an explanation in plain language, a technical research walkthrough, Docker checks and a guided experiment. For a terminal start run `python3 tools/setup.py` or follow the [step-by-step guide](SETUP.md).
+
 **005 · bayesian-inference · Exploratory pilot**
 
 Grouped holdout · UCI Concrete · 1,030 tests

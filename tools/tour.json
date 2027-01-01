@@ -1,0 +1,50 @@
+{
+  "title": "Unseen mixtures",
+  "slug": "concrete",
+  "compose": "anushka-005-concrete",
+  "port": 8775,
+  "cases": [
+    {
+      "name": "All curing ages",
+      "controls": {},
+      "expect": {
+        "groups": 86,
+        "summary.nuts.coverage": 0.84888888889,
+        "summary.advi.coverage": 0.85333333333,
+        "summary.fullrank_advi.coverage": 0.85777777778
+      }
+    },
+    {
+      "name": "Before day 28",
+      "controls": {
+        "age": "early"
+      },
+      "expect": {
+        "groups": 36,
+        "summary.nuts.coverage": 0.88888888889,
+        "summary.nuts.width": 23.501769357
+      }
+    },
+    {
+      "name": "After day 28",
+      "controls": {
+        "age": "late"
+      },
+      "expect": {
+        "groups": 29,
+        "summary.nuts.coverage": 0.765625,
+        "summary.nuts.width": 23.442762838
+      }
+    },
+    {
+      "name": "Gaussian errors, all ages",
+      "controls": {
+        "family": "normal"
+      },
+      "expect": {
+        "summary.nuts.coverage": 0.84444444444,
+        "summary.nuts.rmse": 7.7107261411
+      }
+    }
+  ]
+}
